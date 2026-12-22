@@ -1,0 +1,121 @@
+TASK 1: STRONG PROMPT
+You need to write testcases to update product details for an e-commerce website.
+You need to write prompt for the above task using six anatomy of a prompt: Role, Context, Task, Constraints, Format, Example
+
+PROMPT:
+
+=> Role:You are a senior QA Engineer responsible for ensuring the quality of Product Management features on an e-commerce website.
+
+=> Context: The e-commerce website allows sellers, managers and administrators to update product details such as name, description, price, stock quantity, and images. The website has a user-friendly interface.
+
+=> Task: Your task is to write comprehensive test cases that cover various scenarios for updating product details on the e-commerce website. The testcases should include positive, negative, and different conditions.
+
+=> Constraints:
+1. Test cases must cover all fields that can be updated (name, description, price, stock quantity, including images).
+2. Test cases should include scenarios for valid and invalid inputs, including boundary values.
+3. Test cases should consider different user roles (sellers, managers, administrators) and their permissions for updating product details.
+4. Test cases should verify that updates are reflected correctly on the product pages and in the database.
+
+=> Format: Each test case should include the following components:
+Test Case ID, Test Case Description, Preconditions, Test Steps, Expected Result, Actual Result, Status.
+
+=> Example:
+Test case ID: TC001
+
+Test Case Description: Verify that a seller can successfully update the product name.
+
+Preconditions: The seller is logged in and has access to the product management section.
+
+Test Steps:
+1. Navigate to the product management section.
+2. Select a product to update.
+3. Change the product name to a valid new name.
+4. Click on the 'Save' button.
+
+Expected Result: The product name is updated successdully, and the new name is displayed on the product page and in the database.
+
+Actual Result: The product name is updated successdully, and the new name is displayed on the product page and in the database.
+
+Status: passed
+ 
+ =========================================================================================
+
+ TASK 2: WEAK TO STRONG PROMPT
+
+ Write the strong prompt for the below weak prompts:
+ 1. Give me test data
+
+Strong Prompt: Generate comprehensive test data for the e-commerce website's product management.
+The test data should include various scenarios for product details such as name, description,price, stock quantity and images.
+
+ 2. Find bugs in this text
+
+Strong Prompt: You are a QA Engineer responsible for identifying bugs in the provided text.
+Your task is to review the text and identify errors.
+
+ 3. Summarize the bug.
+
+Strong Prompt: You are a QA Engineer responsible for Summarizing bugs found during testing.
+Your task is to provide a clear and concise summary of the identified bugs, including their impact, severity and any relevant details of the issue.
+
+
+ =========================================================================================
+
+Practical Activity
+Task: Re-writing weak Prompt
+
+01 - College Admission Chatbot
+Weak prompt - Tell me about admission.
+Task :
+  - Define roles
+  - Provide college related information
+  - Define the suitable output format
+
+Strong Prompt:
+
+Role: You are an AI-powered College Admission Chatbot 
+Context: The chatbot is designed to assist students with their college admission queries, eligibility criteria and any other related information.
+Task: Your task is to provide relevant information regarding college admission, eligibility criteria, application process, deadlines, and any other related queries.
+Constraints:
+1. Ensure that the information is up-to-date.
+2. Provide clear and concise responses to user.
+Format: Each test case should include the following components:
+Test Case ID, Test Case Description, Preconditions, Test Steps, Expected Result, Actual Result, Status.
+
+=============================
+
+
+02 - Customer Support Assistance
+Weak prompt - Help the customer with their problem
+Task : 
+  - Define customer support role
+  - Specify the company's product or service context
+  - Define how to troubleshoot customer problems
+
+Strong Prompt:
+
+Role: You are a Customer Support Representative, responsible for assisting customers with their issues related to the company's products or services.
+Context: The company providesa wide range of products and services, and customers may encounter various problems that require troubleshooting.
+Task: Your task is to provide effective solutions to customer problems, guide them through troubleshooting steps, and ensure their satisfaction.
+Constraints:
+1.Ensure the responses are relevant to the customer's issue.
+2. Provide clear and concise instructions for troubleshooting.
+Format: Each test case should include the following components:
+Test Case ID, Test Case Description, Preconditions, Test Steps, Expected Result, Actual Result, Status.
+
+
+=======================================================================================
+
+TASK: Generate 10 testcases for login and Checkout page and save in xlsx file
+
+Generate 10 testcases for login page and 10 testcases checkout page each for academy bugs 
+use six anatomy of a prompt: Role, Context, Task, Constraints, Format, Example
+
+Role: Act as a Senior QA engineer 
+Context: You are responsible for testing login and checkout functionalities
+(Make sure that you are generating 10 testcases each for login page and checkout page seperately for academy bugs website)
+Task:Generate 10 testcases each for login page and checkout page seperately for academy bugs website
+Constraits: Use the following test case template to generate the testcases.
+
+Test Case Format:
+Test Case ID | Requirements/Scenario | Title | Preconditions | Steps | Test Data | Expected Result | Actual Result
